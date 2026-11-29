@@ -22,3 +22,4 @@ file = open("bucket-list. txt", "r")
 print("\n=== Updated Bucket List ===")
 print(file.read())
 file.closed
+

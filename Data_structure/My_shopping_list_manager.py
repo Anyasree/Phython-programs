@@ -41,7 +41,7 @@ shopping_file.write("6. Butter\n")
 shopping_file.write("7. Juice\n")
 
 shopping_file.close()
-
+ 
 print("New items added to the shopping list!")
 
 
@@ -79,3 +79,4 @@ print("================================")
 print("File created:", file_name)
 print("Items were written, appended, and read successfully.")
 print("================================")
+

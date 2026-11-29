@@ -25,4 +25,4 @@ print(fruits)
 print("All fruits: ")
 for fruit in fruits:
     print(fruit)
-    
+     
